@@ -27,3 +27,6 @@ raises the level. Missing a ring or flying too low costs a life; 3 lives.
 - `main.ts` + `vendor/makefun-game.ts` — make.fun kit handover (unchanged vendor)
 
 MIT licensed. All art, names and sounds are original and procedural.
+
+![rank](https://make.fun/badge/best-flight-game-20261219-1200/3370913142-hub/skyline-rings/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261219-1200/3370913142-hub/skyline-rings/reward.svg)
